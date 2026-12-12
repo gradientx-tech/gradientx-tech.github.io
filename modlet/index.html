@@ -71,23 +71,15 @@
         <span class="switch" role="group"><span class="lbl"><span class="en">Where you are</span><span class="zh">你在</span></span>
           <button type="button" data-set-region="cn"><span class="en">Mainland China</span><span class="zh">中国大陆</span></button>
           <button type="button" data-set-region="gl"><span class="en">Elsewhere</span><span class="zh">其他地区</span></button></span>
-        <span class="switch" role="group" hidden><span class="lbl"><span class="en">Computer</span><span class="zh">电脑</span></span>
-          <button type="button" data-set-os="mac">Mac</button>
-          <button type="button" data-set-os="win">Windows</button></span>
       </div>
       <a class="dl mac" id="dl-mac" href="#">
-        ⬇︎ <span class="en">Download for Mac</span><span class="zh">下载 Mac 版</span> <small>· 338 MB</small>
-      </a>
-      <a class="dl win" id="dl-win" href="#">
-        ⬇︎ <span class="en">Download for Windows</span><span class="zh">下载 Windows 版</span> <small>· 81 MB</small>
+        ⬇︎ <span class="en">Download for Mac</span><span class="zh">下载 Mac 版</span> <small class="gl">· 345 MB</small><small class="cn">· 341 MB</small>
       </a>
       <div class="meta mac">
-        <span class="en">Version 0.1.5 (internal test 15) · Apple chip (M1 or later) · macOS 14 or later · 16 GB memory recommended</span>
-        <span class="zh">版本 0.1.5（内测 15）· 需要 Apple 芯片（M1 或更新）· macOS 14 或更新 · 建议 16 GB 内存</span>
-      </div>
-      <div class="meta win">
-        <span class="en">Version 0.1.0 (Windows internal test 5) · Windows 10 or 11, 64-bit · NVIDIA graphics card with 6 GB or more</span>
-        <span class="zh">版本 0.1.0（Windows 内测 5）· Windows 10 或 11（64 位）· 6 GB 以上显存的 NVIDIA 显卡</span>
+        <span class="en gl">Version 0.1.6 (internal test 16) · Apple chip (M1 or later) · macOS 14 or later · 16 GB memory recommended</span>
+        <span class="zh gl">版本 0.1.6（内测 16）· 需要 Apple 芯片（M1 或更新）· macOS 14 或更新 · 建议 16 GB 内存</span>
+        <span class="en cn">Version 0.1.5 (internal test 15) · Apple chip (M1 or later) · macOS 14 or later · 16 GB memory recommended</span>
+        <span class="zh cn">版本 0.1.5（内测 15）· 需要 Apple 芯片（M1 或更新）· macOS 14 或更新 · 建议 16 GB 内存</span>
       </div>
       <div class="note cn">
         <span class="en">For mainland China, Modlet downloads its models from hf-mirror.com by itself. The installer itself still comes from GitHub for now; if it's slow, email us and we'll send it another way.</span>
@@ -101,7 +93,7 @@
       <h2><span class="en">Install</span><span class="zh">安装步骤</span></h2>
       <ol class="en mac">
         <li>Download the installer above and double-click it. A window opens with <b>Modlet</b> in it.</li>
-        <li>Drag <b>Modlet</b> onto <b>Applications</b> in the Finder sidebar (or into the Applications folder in another Finder window). Don't open Modlet from this window: from there it's gone once the installer closes, and it can't update itself. Have an older Modlet? Click <b>Replace</b>: your pets stay.</li>
+        <li>Drag <b>Modlet</b> onto <b>Applications</b>: next to it in the installer window, or in the Finder sidebar. Don't open Modlet from this window: from there it's gone once the installer closes, and it can't update itself. Have an older Modlet? Click <b>Replace</b>: your pets stay.</li>
         <li>Eject the installer (the <b>Modlet</b> disk in Finder's sidebar, or drag it to the Trash). You can delete the downloaded file.</li>
         <li>Open Modlet from <b>Applications</b> (or Launchpad, or Spotlight). The first time, macOS asks whether to open an app downloaded from the internet: click <b>Open</b>. Modlet is signed and checked by Apple.</li>
         <li>Sign up with your email (you must be 18 or over) and enter the 6-digit code we email you. Already have an account? Sign in.</li>
@@ -110,41 +102,15 @@
       </ol>
       <ol class="zh mac">
         <li>下载上面的安装包，双击打开。会出现一个窗口，里面是 <b>Modlet</b>。</li>
-        <li>把 <b>Modlet</b> 拖到访达左边栏的「<b>应用程序</b>」上（或者另开一个访达窗口，拖进「应用程序」文件夹）。不要直接在这个窗口里打开 Modlet：从这里打开的话，关掉安装包它就没了，也没法自动更新。电脑上已经有旧版 Modlet？选「<b>替换</b>」，宠物都会保留。</li>
+        <li>把 <b>Modlet</b> 拖到「<b>应用程序</b>」上：安装包窗口里它旁边就有，也可以拖到访达左边栏的「应用程序」。不要直接在这个窗口里打开 Modlet：从这里打开的话，关掉安装包它就没了，也没法自动更新。电脑上已经有旧版 Modlet？选「<b>替换</b>」，宠物都会保留。</li>
         <li>推出安装包（访达左边栏里的 <b>Modlet</b> 磁盘，或把它拖到废纸篓）。下载的安装包文件之后可以删掉。</li>
         <li>从「<b>应用程序</b>」里打开 Modlet（也可以用启动台或聚焦搜索）。第一次打开时，系统会问要不要打开从网上下载的 App：点「<b>打开</b>」。Modlet 已经过苹果签名和检查。</li>
         <li>用邮箱注册（需要年满 18 岁），输入我们发到你邮箱的 6 位验证码。已经有账号？直接登录。</li>
         <li>第一次打开时，Modlet 会下载它的模型（约 4–5.5 GB，见下方）。下载完之前请保持打开；内容安全检查准备好之后就能聊天了。</li>
         <li>之后的更新是自动的：Modlet 会在后台下载新版本，你退出 Modlet 时装上。</li>
       </ol>
-      <ol class="en win">
-        <li>Download the installer above and open it.</li>
-        <li>The installer isn't signed yet, so Windows SmartScreen warns you: click <b>More info</b>, then <b>Run anyway</b>.</li>
-        <li>Keep the internet on: the installer downloads PyTorch (about 2.6 GB) and checks it. This takes a while; leave it running.</li>
-        <li>Open Modlet from the Start menu. Sign up with your email (you must be 18 or over) and enter the 6-digit code we email you.</li>
-        <li>When you adopt a pet you choose its model (0.6B or 1.7B); it downloads the first time.</li>
-        <li>To update, install the new version over the old one. Don't uninstall first: your pets stay, and PyTorch isn't downloaded again.</li>
-      </ol>
-      <ol class="zh win">
-        <li>下载上面的安装包，双击打开。</li>
-        <li>安装程序还没有签名，Windows 会弹出 SmartScreen 警告：点「<b>更多信息</b>」，再点「<b>仍要运行</b>」。</li>
-        <li>安装时请保持联网：安装程序会下载约 2.6 GB 的 PyTorch 并核对校验和，需要一段时间，请不要关掉。</li>
-        <li>从开始菜单打开 Modlet，用邮箱注册（需要年满 18 岁），输入我们发到你邮箱的 6 位验证码。</li>
-        <li>领养宠物时选模型大小（0.6B 或 1.7B），第一次会下载模型。</li>
-        <li>更新时直接安装新版本覆盖旧版，<b>不要先卸载</b>：宠物都会保留，PyTorch 也不用重新下载。</li>
-      </ol>
     </section>
 
-    <section class="card win">
-      <h2><span class="en">What your PC needs</span><span class="zh">电脑要求</span></h2>
-      <table>
-        <tr><td><span class="en">System</span><span class="zh">系统</span></td><td><span class="en">Windows 10 or 11, 64-bit.</span><span class="zh">Windows 10 或 11（64 位）。</span></td></tr>
-        <tr><td><span class="en">Graphics card</span><span class="zh">显卡</span></td>
-            <td><span class="en">NVIDIA with 6 GB or more (a laptop RTX 3060 is fine), driver 560 or newer. Computers without an NVIDIA card aren't supported yet.</span><span class="zh">6 GB 以上显存的 NVIDIA 显卡（笔记本 RTX 3060 就可以），显卡驱动 560 或更新。暂不支持没有 NVIDIA 显卡的电脑。</span></td></tr>
-        <tr><td><span class="en">Not in this test yet</span><span class="zh">这一版还没有</span></td>
-            <td><span class="en">The pet out on your desktop, and automatic updates.</span><span class="zh">桌面宠物、自动更新。</span></td></tr>
-      </table>
-    </section>
 
     <section class="card mac">
       <h2><span class="en">What your Mac needs</span><span class="zh">电脑要求</span></h2>
@@ -185,16 +151,11 @@
 
     <section class="card">
       <h2><span class="en">Check your download (optional)</span><span class="zh">核对下载的文件（可选）</span></h2>
-      <p class="muted"><span class="en mac">In Terminal, run:</span><span class="zh mac">在「终端」里运行：</span><span class="en win">In Command Prompt, run:</span><span class="zh win">在「命令提示符」里运行：</span></p>
+      <p class="muted"><span class="en mac">In Terminal, run:</span><span class="zh mac">在「终端」里运行：</span></p>
       <div class="mac">
-      <p><code>shasum -a 256 ~/Downloads/<span id="sum-mac-file">Modlet-0.1.5-ab937c5.dmg</span></code></p>
+      <p><code>shasum -a 256 ~/Downloads/<span id="sum-mac-file">Modlet-0.1.6-34477c8.dmg</span></code></p>
       <p class="muted"><span class="en">It should print:</span><span class="zh">应该显示：</span></p>
-      <p><code id="sum-mac">b7086da19c0b55a2c609200d53f0e741497ca209623c373cbbbbcacb060126c4</code></p>
-      </div>
-      <div class="win">
-      <p><code>certutil -hashfile %USERPROFILE%\Downloads\Modlet-Setup-0.1.0-d2a2415.exe SHA256</code></p>
-      <p class="muted"><span class="en">It should print:</span><span class="zh">应该显示：</span></p>
-      <p><code>9ea1c74bd1808397354ce9e5c58f0f8bd634da4d524f6c9ce50135d89a84932f</code></p>
+      <p><code id="sum-mac">b2f3f2a83817976da0febf7d9898e0467c6f31d643816e641ef79e218a9d36e4</code></p>
       </div>
     </section>
 
@@ -213,12 +174,12 @@
   <script>
     (function () {
       // Where each download comes from. "cn": mainland China, its own Mac installer since internal test 12 (Chinese money
-      // packs, Baidu Baike, 12356), still on GitHub until a mainland mirror exists; Windows the same file for both.
+      // packs, Baidu Baike, 12356), still on GitHub until a mainland mirror exists.
       var GH = "https://github.com/gradientx-tech/petai-releases/releases/download/";
       var DL = {
-        gl: { mac: GH + "v0.1.5-test15/Modlet-0.1.5-ab937c5.dmg", win: GH + "v0.1.0-win5/Modlet-Setup-0.1.0-d2a2415.exe",
-              macFile: "Modlet-0.1.5-ab937c5.dmg", macSum: "b7086da19c0b55a2c609200d53f0e741497ca209623c373cbbbbcacb060126c4" },
-        cn: { mac: GH + "v0.1.5-test15/Modlet-CN-0.1.5-ab937c5.dmg", win: GH + "v0.1.0-win5/Modlet-Setup-0.1.0-d2a2415.exe",
+        gl: { mac: GH + "v0.1.6-test16/Modlet-0.1.6-34477c8.dmg",
+              macFile: "Modlet-0.1.6-34477c8.dmg", macSum: "b2f3f2a83817976da0febf7d9898e0467c6f31d643816e641ef79e218a9d36e4" },
+        cn: { mac: GH + "v0.1.5-test15/Modlet-CN-0.1.5-ab937c5.dmg",
               macFile: "Modlet-CN-0.1.5-ab937c5.dmg", macSum: "3052faf32a8f76b04e85c87aaf4993fec1bff4148369c87c2cd472e1e5b6e4a8" }
       };
       var get = function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } };
@@ -226,8 +187,7 @@
       var b = document.body;
       var tz = ""; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (e) {}
       var region = get("modlet.region") || (/^Asia\/(Shanghai|Chongqing|Chungking|Harbin|Urumqi|Kashgar)$/.test(tz) ? "cn" : "gl");
-      // Windows is off the page for now (2026-11-23): its download, steps and needs are still here, hidden; to bring it
-      // back, take "hidden" off the Computer switch and use: get("modlet.os") || (/Windows/i.test(navigator.userAgent) ? "win" : "mac")
+      // Windows taken off the page entirely (2026-12-11: 「windows 的下载页面不要公开」「拿掉下载页的 Windows」)
       var os = "mac";
       var lang = get("petai.lang") || ((navigator.language || "").toLowerCase().indexOf("zh") === 0 ? "zh" : "en");
       var draw = function () {
@@ -238,14 +198,11 @@
         document.getElementById("dl-mac").href = DL[region].mac;
         document.getElementById("sum-mac-file").textContent = DL[region].macFile;
         document.getElementById("sum-mac").textContent = DL[region].macSum;
-        document.getElementById("dl-win").href = DL[region].win;
         document.querySelectorAll("[data-set-region]").forEach(function (x) { x.classList.toggle("on", x.getAttribute("data-set-region") === region); });
-        document.querySelectorAll("[data-set-os]").forEach(function (x) { x.classList.toggle("on", x.getAttribute("data-set-os") === os); });
       };
       draw();
       document.getElementById("lang").onclick = function () { lang = lang === "zh" ? "en" : "zh"; put("petai.lang", lang); draw(); };
       document.querySelectorAll("[data-set-region]").forEach(function (x) { x.onclick = function () { region = x.getAttribute("data-set-region"); put("modlet.region", region); draw(); }; });
-      document.querySelectorAll("[data-set-os]").forEach(function (x) { x.onclick = function () { os = x.getAttribute("data-set-os"); put("modlet.os", os); draw(); }; });
     })();
   </script>
 </body>
